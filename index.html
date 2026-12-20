@@ -179,7 +179,7 @@ figure{margin:2px 0 10px}
       <p class="sub">Physical design · M.Sc. ICT at FAU Erlangen-Nürnberg</p>
     </div>
   </div>
-  <p class="intro">RTL-to-GDSII physical design: floorplan, power grid, placement, CTS, routing, sign-off. Open-source flow (OpenROAD, OpenLane, OpenSTA) on Sky130, Nangate45 and ASAP7. Currently building an agent that automates timing and IR-drop closure.</p>
+  <p class="intro">RTL-to-GDSII physical design: floorplan, power grid, placement, CTS, routing, sign-off. Open-source flow (OpenROAD, OpenLane, OpenSTA) on Sky130, IHP SG13G2, Nangate45 and ASAP7. Latest: a full RISC-V chip with a digital in-memory computing block, signed off on IHP SG13G2.</p>
   <div class="contact"><a class="lnk" href="mailto:kirangirishkumar543@gmail.com"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><span>Email me</span></a><a class="lnk" href="https://github.com/kiran-kichu" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub</span></a><a class="lnk" href="https://linkedin.com/in/kiran-girishkumar-45157b189" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M0 1.15C0 .52.52 0 1.18 0h13.64C15.48 0 16 .52 16 1.15v13.7c0 .63-.52 1.15-1.18 1.15H1.18C.52 16 0 15.48 0 14.85V1.15zM4.9 13.4V6.17H2.5v7.23h2.4zM3.7 5.18c.84 0 1.36-.56 1.36-1.26-.02-.71-.52-1.25-1.34-1.25S2.35 3.2 2.35 3.92c0 .7.52 1.26 1.33 1.26h.02zm2.53 8.22h2.4V9.36c0-.21.02-.43.08-.58.17-.43.57-.88 1.23-.88.87 0 1.22.66 1.22 1.63v3.87h2.4V9.25c0-2.22-1.18-3.25-2.76-3.25-1.3 0-1.86.72-2.18 1.21V6.17h-2.4c.04.68 0 7.23 0 7.23z"/></svg><span>LinkedIn</span></a><a class="lnk" href="resume.pdf" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6M9 14h6M9 17h4"/></svg><span>Resume</span></a><button class="lnk" id="copy" type="button"><svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5a1 1 0 0 1 1-1h10"/></svg><span>Copy email</span></button></div>
   <p class="note">Looking for a <b>Werkstudent</b> position, <b>internship</b> or <b>Master's thesis</b> in physical design. Based in Erlangen.</p>
 
@@ -188,6 +188,7 @@ figure{margin:2px 0 10px}
     <div data-s="pl">Placement</div><div data-s="cts">CTS</div><div data-s="rt">Routing</div><div data-s="so">Sign-off</div>
   </div>
   <div class="flow-legend">Where each project spent its time:
+    <button data-p="rtl syn fp pdn pl cts rt so">IMC chip</button>
     <button data-p="rtl syn fp pdn pl cts rt so">PicoRV32</button>
     <button data-p="rtl syn fp pl cts rt so">Systolic array</button>
     <button data-p="fp pdn rt so">SoC + PDN</button>
@@ -198,6 +199,49 @@ figure{margin:2px 0 10px}
 
 <section id="projects">
   <h2>Projects</h2>
+
+  <article class="proj">
+    <div class="head"><h3>RISC-V chip with digital in-memory computing</h3><span class="date">Nov – Dec 2026</span></div>
+    <div class="tags"><span>IHP SG13G2</span><span>Verilog</span><span>C</span><span>Python</span><span>OpenROAD</span><span>KLayout</span></div>
+    <ul class="pts"><li>Full chip, RTL to signed-off GDS: PicoRV32 core, 8 KB SRAM and my own signed digital compute-in-memory (CIM) macro, connected over memory-mapped I/O.</li><li>The macro does the neural-network multiply-accumulates next to the stored weights, so data doesn't keep moving between CPU and memory.</li><li>Wrote the software too: C driver and NN layer code, plus Python scripts that convert a trained model and check results. A 64→16→10 digit network gives the same answers as the Python model.</li><li>Clean sign-off at 40 MHz on slow and fast corners: 0 DRC, 0 LVS mismatches, 0 antenna violations.</li></ul>
+    <figure>
+      <svg viewBox="0 0 600 120" style="max-width:560px" role="img" aria-label="Block diagram: PicoRV32 core, 8 KB SRAM and CIM macro on a shared bus">
+        <g font-family="IBM Plex Sans" font-size="13" fill="currentColor">
+          <line x1="40" y1="70" x2="560" y2="70" stroke="currentColor" opacity=".35" stroke-width="2"/>
+          <text x="560" y="90" text-anchor="end" font-size="11.5" opacity=".6">memory-mapped bus</text>
+          <rect x="40" y="14" width="140" height="40" rx="5" fill="currentColor" fill-opacity=".08" stroke="currentColor" stroke-opacity=".35"/>
+          <text x="110" y="39" text-anchor="middle">PicoRV32 core</text>
+          <rect x="230" y="14" width="140" height="40" rx="5" fill="currentColor" fill-opacity=".08" stroke="currentColor" stroke-opacity=".35"/>
+          <text x="300" y="39" text-anchor="middle">8 KB SRAM</text>
+          <rect x="420" y="14" width="140" height="40" rx="5" fill="#d0602f" fill-opacity=".12" stroke="#d0602f" stroke-width="1.5"/>
+          <text x="490" y="39" text-anchor="middle" fill="#d0602f" font-weight="600">CIM macro</text>
+          <line x1="110" y1="54" x2="110" y2="70" stroke="currentColor" opacity=".35" stroke-width="2"/>
+          <line x1="300" y1="54" x2="300" y2="70" stroke="currentColor" opacity=".35" stroke-width="2"/>
+          <line x1="490" y1="54" x2="490" y2="70" stroke="#d0602f" stroke-width="2"/>
+          <text x="40" y="112" font-size="12.5" opacity=".6">1.80 × 1.80 mm die · IHP SG13G2 130 nm open PDK</text>
+        </g>
+      </svg>
+    </figure>
+    <figure>
+      <svg viewBox="0 0 600 100" style="max-width:520px" role="img" aria-label="Cycles per image: CPU only versus with the CIM macro">
+        <text x="0" y="30" font-size="13" fill="currentColor" opacity=".7" font-family="IBM Plex Sans">CPU only</text>
+        <rect x="90" y="16" width="480" height="22" rx="3" fill="currentColor" opacity=".18"/>
+        <text x="100" y="32" font-size="13" font-family="IBM Plex Mono" fill="currentColor">89,762 cycles</text>
+        <text x="0" y="78" font-size="13" fill="currentColor" opacity=".7" font-family="IBM Plex Sans">with CIM</text>
+        <rect x="90" y="64" width="110" height="22" rx="3" fill="#d0602f"/>
+        <text x="210" y="80" font-size="13" font-family="IBM Plex Mono" fill="currentColor">20,510 cycles</text>
+        <text x="330" y="80" font-size="13" font-family="IBM Plex Sans" fill="#d0602f">4.4× faster</text>
+        <text x="90" y="98" font-size="12.5" fill="currentColor" opacity=".6" font-family="IBM Plex Sans">one digit image, same network, simulated on the full chip</text>
+      </svg>
+    </figure>
+    <div class="stats">
+      <div class="stat"><b>4.4×</b><small>faster NN inference</small></div>
+      <div class="stat"><b>+0.72 ns</b><small>setup slack @ 40 MHz</small></div>
+      <div class="stat"><b>0.02%</b><small>worst IR drop of VDD</small></div>
+      <div class="stat"><b>1.17 mW</b><small>power (tool estimate)</small></div>
+    </div>
+    <div class="links"><a class="lnk sm" href="https://github.com/kiran-kichu/smacd-imc" target="_blank" rel="noopener"><svg viewBox="0 0 16 16" width="15" height="15" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38v-1.34c-2.23.48-2.7-1.07-2.7-1.07-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.23.83 1.23.83.71 1.22 1.87.87 2.33.66.07-.52.28-.87.5-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82a7.6 7.6 0 0 1 4 0c1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48v2.2c0 .21.15.46.55.38A8 8 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg><span>Code on GitHub</span></a><span>entry for the SMACD 2027 open-source design challenge</span></div>
+  </article>
 
   <article class="proj">
     <div class="head"><h3>PhyFlow: an agent for timing and IR-drop closure</h3><span class="date">May – Aug 2026</span></div>
@@ -333,7 +377,8 @@ figure{margin:2px 0 10px}
 <section id="now">
   <h2>Right now</h2>
   <dl class="now">
-    <dt>Building</dt><dd>PhyFlow power agent for any uploaded design</dd>
+    <dt>Building</dt><dd>Paper on the in-memory computing chip for SMACD 2027</dd>
+    <dt>Studying</dt><dd>In- and near-memory computing architectures (FAU seminar)</dd>
     <dt>Next project</dt><dd>Multi-voltage (UPF) design in OpenROAD</dd>
     <dt>Learning</dt><dd>German (A1)</dd>
   </dl>
@@ -363,9 +408,9 @@ figure{margin:2px 0 10px}
 <section>
   <h2>Skills</h2>
   <dl class="skills">
-    <dt>Physical design</dt><dd>Floorplanning, placement, CTS, routing, STA, multi-corner analysis, PDN design, IR drop, DRC/LVS</dd>
+    <dt>Physical design</dt><dd>Floorplanning, placement, CTS, routing, STA, multi-corner analysis, PDN design, IR drop, DRC/LVS, full-chip integration</dd>
     <dt>Tools</dt><dd>OpenROAD, ORFS, OpenLane, Yosys, OpenSTA, Magic, KLayout, iVerilog, GTKWave, Vivado, Cadence Virtuoso</dd>
-    <dt>Languages</dt><dd>Verilog, Tcl, Python, C</dd>
+    <dt>Languages</dt><dd>Verilog, C, Python, Tcl</dd>
     <dt>Spoken</dt><dd>English (C1), German (A1, learning)</dd>
   </dl>
 </section>
