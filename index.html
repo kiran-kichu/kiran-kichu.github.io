@@ -203,16 +203,16 @@ figure{margin:2px 0 10px}
   <article class="proj">
     <div class="head"><h3>RISC-V chip with digital in-memory computing</h3><span class="date">Nov – Dec 2026</span></div>
     <div class="tags"><span>IHP SG13G2</span><span>Verilog</span><span>C</span><span>Python</span><span>OpenROAD</span><span>KLayout</span></div>
-    <ul class="pts"><li>Full chip, RTL to signed-off GDS: PicoRV32 core, 8 KB SRAM and my own signed digital compute-in-memory (CIM) macro, connected over memory-mapped I/O.</li><li>The macro does the neural-network multiply-accumulates next to the stored weights, so data doesn't keep moving between CPU and memory.</li><li>Wrote the software too: C driver and NN layer code, plus Python scripts that convert a trained model and check results. A 64→16→10 digit network gives the same answers as the Python model.</li><li>Clean sign-off at 40 MHz on slow and fast corners: 0 DRC, 0 LVS mismatches, 0 antenna violations.</li></ul>
+    <ul class="pts"><li>Full chip, RTL to signed-off GDS: PicoRV32 core, 4 KB SRAM and my own signed digital compute-in-memory (CIM) macro, connected over memory-mapped I/O.</li><li>The macro does the neural-network multiply-accumulates next to the stored weights, so data doesn't keep moving between CPU and memory.</li><li>Wrote the software too: C driver and NN layer code, plus Python scripts that convert a trained model and check results. A 64→16→10 digit network gives the same answers as the Python model.</li><li>Clean sign-off at 40 MHz on slow and fast corners: 0 DRC, 0 LVS mismatches, 0 antenna violations.</li></ul>
     <figure>
-      <svg viewBox="0 0 600 120" style="max-width:560px" role="img" aria-label="Block diagram: PicoRV32 core, 8 KB SRAM and CIM macro on a shared bus">
+      <svg viewBox="0 0 600 120" style="max-width:560px" role="img" aria-label="Block diagram: PicoRV32 core, 4 KB SRAM and CIM macro on a shared bus">
         <g font-family="IBM Plex Sans" font-size="13" fill="currentColor">
           <line x1="40" y1="70" x2="560" y2="70" stroke="currentColor" opacity=".35" stroke-width="2"/>
           <text x="560" y="90" text-anchor="end" font-size="11.5" opacity=".6">memory-mapped bus</text>
           <rect x="40" y="14" width="140" height="40" rx="5" fill="currentColor" fill-opacity=".08" stroke="currentColor" stroke-opacity=".35"/>
           <text x="110" y="39" text-anchor="middle">PicoRV32 core</text>
           <rect x="230" y="14" width="140" height="40" rx="5" fill="currentColor" fill-opacity=".08" stroke="currentColor" stroke-opacity=".35"/>
-          <text x="300" y="39" text-anchor="middle">8 KB SRAM</text>
+          <text x="300" y="39" text-anchor="middle">4 KB SRAM</text>
           <rect x="420" y="14" width="140" height="40" rx="5" fill="#d0602f" fill-opacity=".12" stroke="#d0602f" stroke-width="1.5"/>
           <text x="490" y="39" text-anchor="middle" fill="#d0602f" font-weight="600">CIM macro</text>
           <line x1="110" y1="54" x2="110" y2="70" stroke="currentColor" opacity=".35" stroke-width="2"/>
